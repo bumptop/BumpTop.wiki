@@ -7,7 +7,7 @@ BumpTop is a innovative approach to computer interfaces using physics, multi-tou
 It’s a special day for us today.  After many requests, BumpTop is now open source so that its ideas might live on through future interfaces.  We're also including unreleased experimental features we had been working on like an Adobe Flash version of BumpTop (formerly TileUI by Doug McCune) and a version that lets you organizes webpages like 3D physical objects that you can hack on top of.
 
 
-#### History
+##### History
 BumpTop started with a masters thesis and a YouTube video 8 years ago.  A group of University of Toronto grads explored combining 3D user interfaces, touch and physics in innovative ways.  BumpTop quickly became a viral hit, gaining millions of views, a supportive fan community, a TED talk and was ultimately acquired by Google to join the Android team.
 
 #### Future
