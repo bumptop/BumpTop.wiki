@@ -1,6 +1,6 @@
 ![](http://bumptop.github.io/res/bump_bg.jpg)
 
-#### A Multi Touch 3D Physics Desktop
+#### BumpTop - A Multi Touch 3D Physics Desktop
 BumpTop is a fresh approach to computer interfaces using physics, multi-touch gestures and a 3D user interface to provide a more natural, next-generation user experience.  You can download it for your [Mac](https://github.com/bumptop/BumpTop/releases/download/2.5/BumpTopMac-1.05.2.dmg) or [Windows](https://github.com/bumptop/BumpTop/releases/download/2.5/BumpTopWindows-v2.5.exe) computer or explore and build on top of the [source code](https://github.com/bumptop/BumpTop/tree/master) released under the Apache license.  
 
 
