@@ -6,6 +6,8 @@ BumpTop is a 3D desktop user interface inspired by real desks using physics, mul
 ##### Background
 BumpTop started with a [master's thesis](http://www.dgp.toronto.edu/papers/aagarawala_CHI2006.pdf) and a [YouTube video](https://www.youtube.com/watch?v=M0ODskdEPnQ) in 2006.  A group of University of Toronto grads explored combining 3D user interfaces, touch and physics in innovative ways to push user interfaces forward, beyond the "cave painting" era of point-and-click.  BumpTop became a viral hit, gaining millions of views, a [supportive fan community](http://customize.org/bumptop), a [TED talk](http://www.ted.com/talks/anand_agarawala_demos_his_bumptop_desktop) and was ultimately acquired by Google to join the Android team.
 
+![BumpTop Demo Video](http://thenextweb.com/wp-content/blogs.dir/1/files/2010/05/bumptop1.jpg)
+
 ##### Future Development
 BumpTop is now open source so that its ideas might live on through future interfaces.  We're also including unreleased experimental features we had been working on like an Adobe Flash version of BumpTop (formerly [TileUI](http://www.tileui.com/) by [Doug McCune](http://dougmccune.com/blog/)) and a version that lets you organize webpages like 3D physical objects that you can hack on top of.
 
