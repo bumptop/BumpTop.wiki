@@ -6,6 +6,8 @@
 ##### Background
 BumpTop started with a [master's thesis](http://www.dgp.toronto.edu/papers/aagarawala_CHI2006.pdf) and a [YouTube video](https://www.youtube.com/watch?v=M0ODskdEPnQ) in 2006.  A group of University of Toronto grads explored combining 3D user interfaces, touch and physics in innovative ways to push user interfaces forward, beyond the "cave painting" era of point-and-click.  BumpTop became a viral hit, gaining millions of views, a [supportive fan community](http://customize.org/bumptop), a [TED talk](http://www.ted.com/talks/anand_agarawala_demos_his_bumptop_desktop) and was ultimately acquired by Google to join the Android team.
 
+[![TED Talk Thumbnail](http://bumptop.github.io/res/tedtalk.png)](https://www.ted.com/talks/anand_agarawala_demos_his_bumptop_desktop)
+
 ##### Future Development
 BumpTop is now open source so that its ideas might live on through future interfaces.  We're also including unreleased experimental features we had been working on like an Adobe Flash version of BumpTop (formerly [TileUI](http://www.tileui.com/) by [Doug McCune](http://dougmccune.com/blog/)) and a version that lets you organize webpages like 3D physical objects that you can hack on top of.
 
@@ -13,4 +15,3 @@ We really believe we’re just scratching the surface of what's possible with th
 
 ##### Unsupported Release and Development
 Although BumpTop was acquired by Google, this is not an official Google product.  We are excited to have folks develop on top of our work and it is presented here under the [Apache license](https://github.com/bumptop/BumpTop/blob/bccde186b0b071f6bcd9946ad0e73922fbafa0aa/LICENSE) but unfortunately the BumpTop team will not be able to maintain it and so contributions to the main product will not be accepted.  The code is provided on an as-is, unsupported basis but please fork away!  
-
