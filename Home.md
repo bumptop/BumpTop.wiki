@@ -1,4 +1,4 @@
-![](http://bumptop.github.io/res/bump_bg.jpg)
+[![](http://bumptop.github.io/res/bump_bg.jpg)](http://bumptop.github.io)
 
 #### BumpTop - A Multi Touch 3D Physics Desktop
 [BumpTop](http://bumptop.github.io) is a 3D desktop user interface inspired by real desks using physics, multi-touch gestures to drive towards a more expressive, human vision for computing.  You can download it for [Mac](https://github.com/bumptop/BumpTop/releases/download/2.5/BumpTopMac-1.05.2.dmg) and [Windows](https://github.com/bumptop/BumpTop/releases/download/2.5/BumpTopWindows-v2.5.exe) or build on top of the [source code](https://github.com/bumptop/BumpTop/tree/master).  Learn more by watching the [TED talk](http://www.ted.com/talks/anand_agarawala_demos_his_bumptop_desktop).
